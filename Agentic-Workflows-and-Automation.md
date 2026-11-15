@@ -1,4 +1,4 @@
-The repository uses standard GitHub Actions plus GitHub Agentic Workflows (`gh-aw`): Markdown sources compiled to `.lock.yml` files (as of 2026-11-14: 5 agentic sources, 3 standard workflows).
+The repository uses standard GitHub Actions plus GitHub Agentic Workflows (`gh-aw`): Markdown sources compiled to `.lock.yml` files (as of 2026-11-15: 6 agentic sources, 3 standard workflows).
 
 ## Workflows
 
@@ -11,6 +11,7 @@ The repository uses standard GitHub Actions plus GitHub Agentic Workflows (`gh-a
 | `weekly-status-chronicle` | gh-aw | Sundays 21:00 UTC | Weekly status chronicle |
 | `weekly-playbook-freshness` | gh-aw | Mondays 23:00 UTC | Check Playbook freshness |
 | `weekly-wiki-updater` | gh-aw | Weekly (Sunday) | Sync this wiki |
+| `weekly-site-release` | gh-aw | Fridays 12:00 UTC (21:00 JST), manual | Draft bilingual release notes and publish a semver GitHub Release; noops on quiet weeks. Manual inputs: `bump` (auto/minor/patch) and `force` |
 | `monthly-playbook-link-check` | gh-aw | 1st of month 03:00 UTC | Check Playbook links |
 
 ## Pipeline
@@ -22,7 +23,7 @@ flowchart LR
   LOCK --> RUN["Scheduled run"]
   RUN --> AGENT["Agent in sandbox"]
   AGENT --> SO["Safe outputs"]
-  SO --> W["Issue, PR, or wiki"]
+  SO --> W["Issue, PR, wiki, or release"]
 ```
 
 ## Supply-chain and safety

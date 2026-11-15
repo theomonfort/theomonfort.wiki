@@ -14,7 +14,7 @@ Welcome to the wiki for **Théo Monfort's AI-Driven Development Playbook**, a bi
 | [[Changelog Highlights\|Changelog-Highlights]] | How the Changelog works and the latest entries |
 | [[Agentic Workflows and Automation\|Agentic-Workflows-and-Automation]] | GitHub Actions, gh-aw workflows, supply-chain safety |
 
-## At-a-Glance Repository Snapshot (as of 2026-11-14)
+## At-a-Glance Repository Snapshot (as of 2026-11-15)
 
 | Item | Count |
 |---|---:|
@@ -22,7 +22,7 @@ Welcome to the wiki for **Théo Monfort's AI-Driven Development Playbook**, a bi
 | Hands-on steps | 15 |
 | Equipment items | 32 |
 | Changelog entries | 55 |
-| Agentic workflow sources (`.md`) | 5 |
+| Agentic workflow sources (`.md`) | 6 |
 | Standard Actions workflows (`.yml`) | 3 |
 
 ## Quick start
