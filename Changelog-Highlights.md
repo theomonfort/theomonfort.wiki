@@ -1,4 +1,4 @@
-The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (55 entries as of 2026-11-14).
+The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (61 entries as of 2026-11-22).
 
 ## How it works
 
@@ -7,10 +7,16 @@ The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is 
 - `event: universe-2026` shows a Universe 2026 badge.
 - Presentation selection mode lets presenters pick entries to show; the selection is stored in `localStorage` under `akq:changelog:selection:v1`.
 
-## 20 most recent entries (as of 2026-11-14)
+## 20 most recent entries (as of 2026-11-22)
 
 | Date | Category | Title | Source |
 |---|---|---|---|
+| 2026-11-13 | copilot | Gemini 4 in Copilot: Argon, Carbon, and Hydrogen | [link](https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot) |
+| 2026-11-13 | copilot | GitHub Enterprise Server is now supported in the Copilot app | [link](https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app) |
+| 2026-11-10 | administration | GitHub Apps can manage enterprise Copilot seats | [link](https://github.blog/changelog/2026-11-10-github-app-support-for-enterprise-copilot-seat-management) |
+| 2026-11-10 | security | Dependabot alerts will pause on inactive repositories | [link](https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/) |
+| 2026-11-09 | security | Secret scanning now scans GitHub Actions workflow logs | [link](https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/) |
+| 2026-11-05 | review | A new pull request overview page is in public preview | [link](https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview) |
 | 2026-10-28 | security | Universe security roundup: detect, prioritize, and fix 🌌 | [link](https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app) |
 | 2026-10-28 | administration | GitHub Enterprise includes Copilot access 🌌 | [link](https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot) |
 | 2026-10-28 | copilot | Copilot in VS Code: persistent agents and connected sessions 🌌 | [link](https://github.blog/changelog/2026-10-28-github-copilot-in-vs-code-universe-releases) |
@@ -25,11 +31,5 @@ The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is 
 | 2026-10-23 | security | Public monitoring: triage, validity checks, API, and webhooks | [link](https://github.blog/changelog/2026-10-23-public-monitoring-adds-triage-validity-api-and-webhooks/) |
 | 2026-10-22 | administration | Copilot impact dashboard: compare adoption with industry peers | [link](https://github.blog/changelog/2026-10-22-industry-comparisons-in-the-copilot-impact-dashboard/) |
 | 2026-10-21 | security | GitHub CLI: short-lived OAuth tokens without repeated sign-ins | [link](https://github.blog/changelog/2026-10-21-github-cli-opt-in-to-expiring-auto-refreshing-oauth-tokens/) |
-| 2026-10-20 | security | Package firewall: block risky npm packages before installation | [link](https://github.blog/changelog/2026-10-20-github-package-firewall-in-public-preview/) |
-| 2026-10-19 | administration | Copilot model policy API: automate existing model controls | [link](https://github.blog/changelog/2026-10-19-copilot-model-policy-api-for-enterprise-orgs-and-teams/) |
-| 2026-10-16 | security | Open source license compliance is generally available | [link](https://github.blog/changelog/2026-10-16-open-source-license-compliance-generally-available/) |
-| 2026-10-15 | copilot | Copilot in Slack and Teams: work across repositories | [link](https://github.blog/changelog/2026-10-15-copilot-in-slack-and-teams-adds-model-and-repository-updates/) |
-| 2026-10-15 | security | Agentic autofix for code scanning alerts is generally available | [link](https://github.blog/changelog/2026-10-15-agentic-autofix-for-code-scanning-alerts-general-availability/) |
-| 2026-10-14 | copilot | HydraFusion updates and the new HydraFusion Max | [link](https://github.blog/changelog/2026-10-14-hydrafusion-updates-and-new-max-option/) |
 
 🌌 = Universe 2026 entry.

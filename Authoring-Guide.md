@@ -9,6 +9,7 @@ Rules for contributing content. Always run `pnpm build` before finishing; it val
 - `links` use official, fully-qualified URLs, grouped with emoji prefixes such as `📖 Official Documentation` and `📰 Recent Changelog`.
 - Flag new or updated entries and navigation hints in `src/lib/playbook-meta.ts` (`NEW_PLAYBOOK_SLUGS`, `NAV_HINT_SLIDES`).
 - The `md-slides-creator` skill (`.github/skills/`) helps produce schema-correct decks.
+- Presentation target: a 15-inch Mac, Chrome at 125% zoom, TOC hidden. Each slide must fit without vertical scrolling in both locales and both themes (check 1360 x 740 and 1280 x 720 viewports).
 
 ## Hands-on Workshop (`src/content/handson/`)
 
@@ -37,5 +38,5 @@ pnpm install
 pnpm build
 ```
 
-- Do not commit build output or `.github/hooks/session.log`.
+- Do not commit generated build output.
 - Update both locales when changing shared content.
