@@ -1,4 +1,4 @@
-The workshop rebuilds a simplified version of this Playbook site together with Copilot. It has 14 steps, about 175 minutes in total (as of 2026-11-22). Live pages: `https://theomonfort.github.io/theomonfort/en/handson/<stepSlug>/`.
+The workshop rebuilds a simplified version of this Playbook site together with Copilot. It has 14 steps, about 175 minutes in total (as of 2026-11-29). Live pages: `https://theomonfort.github.io/theomonfort/en/handson/<stepSlug>/`.
 
 ## Hands-on Workshop Steps
 
@@ -19,7 +19,7 @@ The workshop rebuilds a simplified version of this Playbook site together with C
 | 13 | [OPERATE: Agentic Workflow](https://theomonfort.github.io/theomonfort/en/handson/operate-agentic-workflow/) | 15 | Experience an Agentic Workflow that detects code changes and runs autonomous tasks. |
 | 14 | [Congratulations](https://theomonfort.github.io/theomonfort/en/handson/congratulations/) | 5 | Recap of the PLAN → CODE → REVIEW → TEST & SECURE → OPERATE journey. |
 
-## Equipment (32 items, as of 2026-11-22)
+## Equipment (32 items, as of 2026-11-29)
 
 Equipment is the "loadout" page (https://theomonfort.github.io/theomonfort/en/skills/), grouped in 6 sections.
 

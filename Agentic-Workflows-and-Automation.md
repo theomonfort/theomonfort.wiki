@@ -1,4 +1,4 @@
-The repository uses standard GitHub Actions plus GitHub Agentic Workflows (`gh-aw`): Markdown sources compiled to `.lock.yml` files (as of 2026-11-22: 6 agentic sources, 3 standard workflows).
+The repository uses standard GitHub Actions plus GitHub Agentic Workflows (`gh-aw`): Markdown sources compiled to `.lock.yml` files (as of 2026-11-29: 7 agentic sources, 3 standard workflows).
 
 ## Workflows
 
@@ -8,6 +8,7 @@ The repository uses standard GitHub Actions plus GitHub Agentic Workflows (`gh-a
 | `seed-workshop-repo.yml` | Actions | Tuesdays 00:00 UTC | Seed the workshop repository |
 | `agentics-maintenance.yml` | Actions | Daily 00:37 UTC, manual | Maintenance operations for agentic workflows |
 | `daily-repo-status` | gh-aw | Daily 22:00 UTC | Repository status report |
+| `daily-tech-digest` | gh-aw | Daily 23:00 UTC (08:00 JST), manual with `dry_run` | Original Japanese digest of official GitHub and Microsoft updates; deterministic RSS collection (`automation/daily_tech_digest.py`) and publication guards around Copilot summaries |
 | `weekly-status-chronicle` | gh-aw | Sundays 21:00 UTC | Weekly status chronicle |
 | `weekly-playbook-freshness` | gh-aw | Mondays 23:00 UTC | Check Playbook freshness |
 | `weekly-wiki-updater` | gh-aw | Weekly (Sunday) | Sync this wiki |

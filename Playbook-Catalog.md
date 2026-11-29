@@ -1,4 +1,4 @@
-Complete directory of the 39 Playbook decks (as of 2026-11-22). Each deck exists in Japanese (primary) and English. Links: `https://theomonfort.github.io/theomonfort/en/playbook/<slug>/` (EN) and `https://theomonfort.github.io/theomonfort/playbook/<slug>/` (JA).
+Complete directory of the 39 Playbook decks (as of 2026-11-29). Each deck exists in Japanese (primary) and English. Links: `https://theomonfort.github.io/theomonfort/en/playbook/<slug>/` (EN) and `https://theomonfort.github.io/theomonfort/playbook/<slug>/` (JA).
 
 ## Introduction (3)
 
