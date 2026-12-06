@@ -1,1 +1,1 @@
-[Live Playbook](https://theomonfort.github.io/theomonfort/) · [English Site](https://theomonfort.github.io/theomonfort/en/) · [Repository](https://github.com/theomonfort/theomonfort) · Last synced: 2026-11-29
+[Live Playbook](https://theomonfort.github.io/theomonfort/) · [English Site](https://theomonfort.github.io/theomonfort/en/) · [Repository](https://github.com/theomonfort/theomonfort) · Last synced: 2026-12-06

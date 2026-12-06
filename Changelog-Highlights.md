@@ -1,4 +1,4 @@
-The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (71 entries as of 2026-11-29).
+The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (72 entries as of 2026-12-06).
 
 ## How it works
 
@@ -7,10 +7,11 @@ The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is 
 - `event: universe-2026` shows a Universe 2026 badge.
 - Presentation selection mode lets presenters pick entries to show; the selection is stored in `localStorage` under `akq:changelog:selection:v1`.
 
-## 20 most recent entries (as of 2026-11-29)
+## 20 most recent entries (as of 2026-12-06)
 
 | Date | Category | Title | Source |
 |---|---|---|---|
+| 2026-12-01 | administration | Upcoming GitHub platform limits protect the customer experience | [link](https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/) |
 | 2026-11-25 | review | Copilot code review billing will default to the organization | [link](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/) |
 | 2026-11-18 | copilot | Customize GitHub Copilot for your team | [link](https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team/) |
 | 2026-11-17 | security | Run secret scanning on demand with Copilot security review | [link](https://github.blog/changelog/2026-11-17-secret-scanning-on-demand-for-developers-and-agents/) |
@@ -30,6 +31,5 @@ The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is 
 | 2026-10-28 | security | Universe security roundup: detect, prioritize, and fix 🌌 | [link](https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app) |
 | 2026-10-28 | administration | GitHub Enterprise includes Copilot access 🌌 | [link](https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot) |
 | 2026-10-28 | copilot | Copilot in VS Code: persistent agents and connected sessions 🌌 | [link](https://github.blog/changelog/2026-10-28-github-copilot-in-vs-code-universe-releases) |
-| 2026-10-28 | copilot | Generate and edit images without leaving Copilot 🌌 | [link](https://github.blog/changelog/2026-10-28-generate-and-edit-images-directly-in-copilot) |
 
 🌌 = Universe 2026 entry.

@@ -1,4 +1,4 @@
-Complete directory of the 39 Playbook decks (as of 2026-11-29). Each deck exists in Japanese (primary) and English. Links: `https://theomonfort.github.io/theomonfort/en/playbook/<slug>/` (EN) and `https://theomonfort.github.io/theomonfort/playbook/<slug>/` (JA).
+Complete directory of the 40 Playbook decks (as of 2026-12-06). Each deck exists in Japanese (primary) and English. Links: `https://theomonfort.github.io/theomonfort/en/playbook/<slug>/` (EN) and `https://theomonfort.github.io/theomonfort/playbook/<slug>/` (JA).
 
 ## Introduction (3)
 
@@ -8,13 +8,14 @@ Complete directory of the 39 Playbook decks (as of 2026-11-29). Each deck exists
 | GitHub Copilot | `github-copilot` | The world's most widely used AI development tool. An orchestrator that lets you freely combine major AI models with a variety of surfaces. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/github-copilot/) · [JA](https://theomonfort.github.io/theomonfort/playbook/github-copilot/) |
 | Hands-on | `hands-on` | A workshop where you rebuild a simplified version of this playbook site from scratch together with Copilot, touching the main concepts end-to-end. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/hands-on/) · [JA](https://theomonfort.github.io/theomonfort/playbook/hands-on/) |
 
-## Plan (8)
+## Plan (9)
 
 | Title | Slug | Summary | Links |
 |---|---|---|---|
 | MCP Server | `mcp` | MCP is a method for providing additional context to AI models. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/mcp/) · [JA](https://theomonfort.github.io/theomonfort/playbook/mcp/) |
 | Instructions | `instructions` | Persistent rule files that give AI standing development guidelines at the repository or file level. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/instructions/) · [JA](https://theomonfort.github.io/theomonfort/playbook/instructions/) |
 | Agent Skills | `agent-skills` | Reusable instruction packs that teach Copilot agents specialized tasks, loaded automatically when the request matches. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/agent-skills/) · [JA](https://theomonfort.github.io/theomonfort/playbook/agent-skills/) |
+| Plugins | `plugins` | Package skills, agents, MCP integrations, and hooks together, then distribute and enforce approved plugins with managed settings. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/plugins/) · [JA](https://theomonfort.github.io/theomonfort/playbook/plugins/) |
 | Custom Agent | `custom-agent` | A specialist profile bundling role, tools, and behavior for Copilot (Planner, Reviewer, Tester personas). | [EN](https://theomonfort.github.io/theomonfort/en/playbook/custom-agent/) · [JA](https://theomonfort.github.io/theomonfort/playbook/custom-agent/) |
 | Collaboration Tools | `collaboration-tools` | GitHub's toolbox for working together: Pull Requests, Issues & Sub-issues, Discussions, and Projects. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/collaboration-tools/) · [JA](https://theomonfort.github.io/theomonfort/playbook/collaboration-tools/) |
 | Harness Engineering | `harness-engineering` | Set up the context, tools, guardrails, and checks that help AI agents complete tasks safely and effectively. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/harness-engineering/) · [JA](https://theomonfort.github.io/theomonfort/playbook/harness-engineering/) |
@@ -27,7 +28,7 @@ Complete directory of the 39 Playbook decks (as of 2026-11-29). Each deck exists
 |---|---|---|---|
 | Copilot CLI | `cli` | Copilot in the terminal. An IDE-agnostic colleague that moves between planning, implementation, and review with Shift+Tab. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/cli/) · [JA](https://theomonfort.github.io/theomonfort/playbook/cli/) |
 | Cloud Agent | `cloud-agent` | Assign an Issue and it implements, verifies, and returns a PR from a GitHub Actions runner. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/cloud-agent/) · [JA](https://theomonfort.github.io/theomonfort/playbook/cloud-agent/) |
-| Codespaces | `codespaces` | Customizable cloud development environments; a safe sandbox for AI experiments. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/codespaces/) · [JA](https://theomonfort.github.io/theomonfort/playbook/codespaces/) |
+| Codespaces | `codespaces` | Customizable cloud development environments; a safe sandbox for AI experiments. Now includes a Codespaces security model slide. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/codespaces/) · [JA](https://theomonfort.github.io/theomonfort/playbook/codespaces/) |
 | Copilot in VS Code | `copilot-chat` | Work with Copilot in VS Code through the Chat view and Agents window, with a shared harness and connected sessions. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/copilot-chat/) · [JA](https://theomonfort.github.io/theomonfort/playbook/copilot-chat/) |
 | Partner agents | `partner-agent` | Launch coding agents other than Copilot, such as Claude or Codex, from VS Code and GitHub. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/partner-agent/) · [JA](https://theomonfort.github.io/theomonfort/playbook/partner-agent/) |
 | Copilot App | `copilot-app` | Give Copilot a goal, connect your context, and review the results. Coordinate agents across repositories and continue cloud sessions across devices. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/copilot-app/) · [JA](https://theomonfort.github.io/theomonfort/playbook/copilot-app/) |
@@ -46,7 +47,7 @@ Complete directory of the 39 Playbook decks (as of 2026-11-29). Each deck exists
 | Title | Slug | Summary | Links |
 |---|---|---|---|
 | GitHub Actions | `github-actions` | GitHub's native CI/CD and automation platform. Cloud Agent and Copilot Code Review also run on top of it. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/github-actions/) · [JA](https://theomonfort.github.io/theomonfort/playbook/github-actions/) |
-| GHAS | `github-advanced-security` | GitHub's paid security suite: Secret Protection ($19) and Code Security ($30), billed per active committer. Public repos are free. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/github-advanced-security/) · [JA](https://theomonfort.github.io/theomonfort/playbook/github-advanced-security/) |
+| GHAS | `github-advanced-security` | GitHub's paid security suite: Secret Protection ($19) and Code Security ($30), billed per active committer. Public repos are free. Includes GHAS role permissions. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/github-advanced-security/) · [JA](https://theomonfort.github.io/theomonfort/playbook/github-advanced-security/) |
 | Secret Protection | `secret-scanning` | Detecting and preventing secret leaks with secret scanning and push protection. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/secret-scanning/) · [JA](https://theomonfort.github.io/theomonfort/playbook/secret-scanning/) |
 | Code Scanning | `code-scanning` | CodeQL static analysis (SAST) with Copilot Autofix suggestions for eligible findings. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/code-scanning/) · [JA](https://theomonfort.github.io/theomonfort/playbook/code-scanning/) |
 | Code Quality | `code-quality` | Catch reliability and maintainability issues before merge using CodeQL and AI; enforce quality gates with rulesets. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/code-quality/) · [JA](https://theomonfort.github.io/theomonfort/playbook/code-quality/) |
