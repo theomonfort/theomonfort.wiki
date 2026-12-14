@@ -1,4 +1,4 @@
-The workshop rebuilds a simplified version of this Playbook site together with Copilot. It has 14 steps, about 175 minutes in total (as of 2026-11-29). Live pages: `https://theomonfort.github.io/theomonfort/en/handson/<stepSlug>/`.
+The workshop rebuilds a simplified version of this Playbook site together with Copilot. It has 13 steps, about 180 minutes in total (as of 2026-12-14). Live pages: `https://theomonfort.github.io/theomonfort/en/handson/<stepSlug>/`.
 
 ## Hands-on Workshop Steps
 
@@ -13,13 +13,12 @@ The workshop rebuilds a simplified version of this Playbook site together with C
 | 7 | [REVIEW: Copilot Code Review](https://theomonfort.github.io/theomonfort/en/handson/review-copilot-code-review/) | 15 | Set up automatic Copilot Code Review on every PR. |
 | 8 | [CODE: Cloud Agent (optional)](https://theomonfort.github.io/theomonfort/en/handson/code-cloud-agent/) | 20 | Delegate presentation mode and its TOC to Cloud Agent, then review and merge. checkpoint2 is an alternative. |
 | 9 | [TEST & SECURE: Actions](https://theomonfort.github.io/theomonfort/en/handson/test-secure-actions/) | 15 | Agree on useful tests, generate them with official Playwright agents, and run them on every PR. |
-| 10 | [TEST & SECURE: Dependabot](https://theomonfort.github.io/theomonfort/en/handson/test-secure-dependabot/) | 3 | Turn on Dependabot to scan dependencies for vulnerabilities. |
-| 11 | [TEST & SECURE: CodeQL](https://theomonfort.github.io/theomonfort/en/handson/test-secure-codeql/) | 2 | Turn on CodeQL static analysis. |
-| 12 | [CODE: Copilot App / Projects (optional)](https://theomonfort.github.io/theomonfort/en/handson/code-copilot-app/) | 20 | Adapt reference repositories with a Copilot App Project and a Word brief. |
-| 13 | [OPERATE: Agentic Workflow](https://theomonfort.github.io/theomonfort/en/handson/operate-agentic-workflow/) | 15 | Experience an Agentic Workflow that detects code changes and runs autonomous tasks. |
-| 14 | [Congratulations](https://theomonfort.github.io/theomonfort/en/handson/congratulations/) | 5 | Recap of the PLAN → CODE → REVIEW → TEST & SECURE → OPERATE journey. |
+| 10 | [TEST & SECURE: GHAS](https://theomonfort.github.io/theomonfort/en/handson/test-secure-ghas/) | 10 | Turn on Secret Protection, Dependabot, CodeQL and Code Quality, then check the new checks on your open test PR. |
+| 11 | [CODE: Copilot App / Projects (optional)](https://theomonfort.github.io/theomonfort/en/handson/code-copilot-app/) | 20 | Give a Copilot App Project user feedback and three repositories, let it pick the themes, and run several sessions in parallel. |
+| 12 | [OPERATE: Agentic Workflow](https://theomonfort.github.io/theomonfort/en/handson/operate-agentic-workflow/) | 15 | Experience an Agentic Workflow that detects code changes and runs autonomous tasks. |
+| 13 | [Congratulations](https://theomonfort.github.io/theomonfort/en/handson/congratulations/) | 5 | Recap of the PLAN → CODE → REVIEW → TEST & SECURE → OPERATE journey. |
 
-## Equipment (32 items, as of 2026-11-29)
+## Equipment (32 items, as of 2026-12-14)
 
 Equipment is the "loadout" page (https://theomonfort.github.io/theomonfort/en/skills/), grouped in 6 sections.
 

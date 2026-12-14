@@ -1,16 +1,17 @@
-The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (72 entries as of 2026-12-06).
+The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (73 entries as of 2026-12-14).
 
 ## How it works
 
 - Entries live in `src/content/changelog/ja/` and `en/` as Markdown with frontmatter (`title`, `date`, `summary`, `category`, `source`, optional `event`, `status`, `demo`, `demoUrl`, `demoLinks`).
-- Categories: `review`, `security`, `copilot`, `actions`, `administration`, `issues`. The page provides category filters.
+- Categories: `review`, `security`, `copilot`, `actions`, `administration`, `issues`. The page provides category filters and a search box.
 - `event: universe-2026` shows a Universe 2026 badge.
 - Presentation selection mode lets presenters pick entries to show; the selection is stored in `localStorage` under `akq:changelog:selection:v1`.
 
-## 20 most recent entries (as of 2026-12-06)
+## 20 most recent entries (as of 2026-12-14)
 
 | Date | Category | Title | Source |
 |---|---|---|---|
+| 2026-12-04 | security | Repository code coverage view | [link](https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/) |
 | 2026-12-01 | administration | Upcoming GitHub platform limits protect the customer experience | [link](https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/) |
 | 2026-11-25 | review | Copilot code review billing will default to the organization | [link](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/) |
 | 2026-11-18 | copilot | Customize GitHub Copilot for your team | [link](https://github.blog/changelog/2026-11-18-customize-github-copilot-for-your-team/) |
@@ -30,6 +31,5 @@ The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is 
 | 2026-11-05 | review | A new pull request overview page is in public preview | [link](https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview) |
 | 2026-10-28 | security | Universe security roundup: detect, prioritize, and fix 🌌 | [link](https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app) |
 | 2026-10-28 | administration | GitHub Enterprise includes Copilot access 🌌 | [link](https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot) |
-| 2026-10-28 | copilot | Copilot in VS Code: persistent agents and connected sessions 🌌 | [link](https://github.blog/changelog/2026-10-28-github-copilot-in-vs-code-universe-releases) |
 
 🌌 = Universe 2026 entry.

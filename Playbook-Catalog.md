@@ -1,12 +1,13 @@
-Complete directory of the 40 Playbook decks (as of 2026-12-06). Each deck exists in Japanese (primary) and English. Links: `https://theomonfort.github.io/theomonfort/en/playbook/<slug>/` (EN) and `https://theomonfort.github.io/theomonfort/playbook/<slug>/` (JA).
+Complete directory of the 42 Playbook decks (as of 2026-12-14). Each deck exists in Japanese (primary) and English. Links: `https://theomonfort.github.io/theomonfort/en/playbook/<slug>/` (EN) and `https://theomonfort.github.io/theomonfort/playbook/<slug>/` (JA).
 
-## Introduction (3)
+## Introduction (4)
 
 | Title | Slug | Summary | Links |
 |---|---|---|---|
 | GitHub | `github` | The AI-native developer platform used by more than 225 million developers (as of September 2026). From Pull Requests to GitHub Copilot, GitHub continues to shape the history of software development. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/github/) · [JA](https://theomonfort.github.io/theomonfort/playbook/github/) |
 | GitHub Copilot | `github-copilot` | The world's most widely used AI development tool. An orchestrator that lets you freely combine major AI models with a variety of surfaces. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/github-copilot/) · [JA](https://theomonfort.github.io/theomonfort/playbook/github-copilot/) |
 | Hands-on | `hands-on` | A workshop where you rebuild a simplified version of this playbook site from scratch together with Copilot, touching the main concepts end-to-end. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/hands-on/) · [JA](https://theomonfort.github.io/theomonfort/playbook/hands-on/) |
+| Copilot Fusion | `copilot-fusion` | From model selection to task fitness and multi-model workflow orchestration. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/copilot-fusion/) · [JA](https://theomonfort.github.io/theomonfort/playbook/copilot-fusion/) |
 
 ## Plan (9)
 
@@ -63,7 +64,7 @@ Complete directory of the 40 Playbook decks (as of 2026-12-06). Each deck exists
 | Token Optimization | `token-optimization` | Make tokens cheaper by raising agent quality: model choice, context engineering, guardrails, and agent configs. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/token-optimization/) · [JA](https://theomonfort.github.io/theomonfort/playbook/token-optimization/) |
 | Operational Tools | `operational-tools` | Private Packages and the container registry, and Integrations (GitHub Apps). | [EN](https://theomonfort.github.io/theomonfort/en/playbook/operational-tools/) · [JA](https://theomonfort.github.io/theomonfort/playbook/operational-tools/) |
 
-## Administration (7)
+## Administration (8)
 
 | Title | Slug | Summary | Links |
 |---|---|---|---|
@@ -74,3 +75,4 @@ Complete directory of the 40 Playbook decks (as of 2026-12-06). Each deck exists
 | Usage-based Billing | `usage-based-billing` | Since June 1, 2026 Copilot cost follows processed tokens, shown and budgeted in GitHub AI credits (1 credit = $0.01 USD). | [EN](https://theomonfort.github.io/theomonfort/en/playbook/usage-based-billing/) · [JA](https://theomonfort.github.io/theomonfort/playbook/usage-based-billing/) |
 | Governance | `governance` | Organization structure, teams, access roles, policies, rulesets, and Copilot managed settings. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/governance/) · [JA](https://theomonfort.github.io/theomonfort/playbook/governance/) |
 | Cost centers & budgets | `cost-centers-and-budgets` | Group metered spending with cost centers; manage budgets, alerts, usage limits, and AI credit pools. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/cost-centers-and-budgets/) · [JA](https://theomonfort.github.io/theomonfort/playbook/cost-centers-and-budgets/) |
+| Other | `other` | Enterprise administration topics that do not yet have their own category. | [EN](https://theomonfort.github.io/theomonfort/en/playbook/other/) · [JA](https://theomonfort.github.io/theomonfort/playbook/other/) |
