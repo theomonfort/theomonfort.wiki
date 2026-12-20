@@ -1,4 +1,4 @@
-The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (73 entries as of 2026-12-14).
+The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is a curated list of official GitHub changelog posts, each with a Japanese and English entry (78 entries as of 2026-12-20).
 
 ## How it works
 
@@ -7,10 +7,15 @@ The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is 
 - `event: universe-2026` shows a Universe 2026 badge.
 - Presentation selection mode lets presenters pick entries to show; the selection is stored in `localStorage` under `akq:changelog:selection:v1`.
 
-## 20 most recent entries (as of 2026-12-14)
+## 20 most recent entries (as of 2026-12-20)
 
 | Date | Category | Title | Source |
 |---|---|---|---|
+| 2026-12-12 | copilot | Decision models: instant yes/no and classification before running an agent | [link](https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/) |
+| 2026-12-10 | copilot | Programmatic tool calling in GitHub Copilot | [link](https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/) |
+| 2026-12-10 | issues | Issue artifacts are generally available | [link](https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/) |
+| 2026-12-09 | copilot | Work with Word, Excel, and PowerPoint files in the Copilot app | [link](https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/) |
+| 2026-12-08 | security | Secret scanning for Actions workflow logs is generally available | [link](https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/) |
 | 2026-12-04 | security | Repository code coverage view | [link](https://github.blog/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/) |
 | 2026-12-01 | administration | Upcoming GitHub platform limits protect the customer experience | [link](https://blog.github.com/changelog/2026-12-01-upcoming-github-platform-updates-to-protect-the-customer-experience/) |
 | 2026-11-25 | review | Copilot code review billing will default to the organization | [link](https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization/) |
@@ -26,10 +31,5 @@ The Changelog page (https://theomonfort.github.io/theomonfort/en/changelog/) is 
 | 2026-11-13 | copilot | Gemini 4 in Copilot: Argon, Carbon, and Hydrogen | [link](https://github.blog/changelog/2026-11-13-gemini-4-hydrogen-in-github-copilot) |
 | 2026-11-13 | copilot | GitHub Enterprise Server is now supported in the Copilot app | [link](https://github.blog/changelog/2026-11-13-github-enterprise-server-support-in-the-github-copilot-app) |
 | 2026-11-10 | administration | GitHub Apps can manage enterprise Copilot seats | [link](https://github.blog/changelog/2026-11-10-github-app-support-for-enterprise-copilot-seat-management) |
-| 2026-11-10 | security | Dependabot alerts will pause on inactive repositories | [link](https://github.blog/changelog/2026-11-10-dependabot-alerts-will-pause-on-inactive-repositories/) |
-| 2026-11-09 | security | Secret scanning now scans GitHub Actions workflow logs | [link](https://github.blog/changelog/2026-11-09-secret-scanning-detects-secrets-in-github-actions-workflow-logs/) |
-| 2026-11-05 | review | A new pull request overview page is in public preview | [link](https://github.blog/changelog/2026-11-05-new-pull-request-overview-page-in-public-preview) |
-| 2026-10-28 | security | Universe security roundup: detect, prioritize, and fix 🌌 | [link](https://github.blog/changelog/2026-10-28-security-extension-for-the-github-copilot-app) |
-| 2026-10-28 | administration | GitHub Enterprise includes Copilot access 🌌 | [link](https://github.blog/changelog/2026-10-28-github-enterprise-now-includes-access-to-github-copilot) |
 
 🌌 = Universe 2026 entry.

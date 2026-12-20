@@ -1,4 +1,4 @@
-The workshop rebuilds a simplified version of this Playbook site together with Copilot. It has 13 steps, about 180 minutes in total (as of 2026-12-14). Live pages: `https://theomonfort.github.io/theomonfort/en/handson/<stepSlug>/`.
+The workshop rebuilds a simplified version of this Playbook site together with Copilot. It has 13 steps, about 180 minutes in total (as of 2026-12-20). Live pages: `https://theomonfort.github.io/theomonfort/en/handson/<stepSlug>/`.
 
 ## Hands-on Workshop Steps
 
@@ -18,7 +18,7 @@ The workshop rebuilds a simplified version of this Playbook site together with C
 | 12 | [OPERATE: Agentic Workflow](https://theomonfort.github.io/theomonfort/en/handson/operate-agentic-workflow/) | 15 | Experience an Agentic Workflow that detects code changes and runs autonomous tasks. |
 | 13 | [Congratulations](https://theomonfort.github.io/theomonfort/en/handson/congratulations/) | 5 | Recap of the PLAN → CODE → REVIEW → TEST & SECURE → OPERATE journey. |
 
-## Equipment (32 items, as of 2026-12-14)
+## Equipment (32 items, as of 2026-12-20)
 
 Equipment is the "loadout" page (https://theomonfort.github.io/theomonfort/en/skills/), grouped in 6 sections.
 
@@ -36,6 +36,7 @@ Equipment is the "loadout" page (https://theomonfort.github.io/theomonfort/en/sk
 | Path | Contents |
 |---|---|
 | `.github/skills/` | `frontend-design`, `md-slides-creator`, `prototyper` |
-| `.github/agents/` | `coder`, `designer`, `orchestrator`, `planner` custom agents |
 | `.github/instructions/` | `frontend.instructions.md` (retro JRPG design tokens, path-scoped to UI files) |
-| `.github/copilot-instructions.md` | Repository-wide Copilot instructions |
+| `AGENTS.md` | Repository-wide agent and Copilot instructions (merged from the former `.github/copilot-instructions.md`) |
+
+The former `.github/agents/` custom agents (`coder`, `designer`, `orchestrator`, `planner`) were removed in December 2026.
